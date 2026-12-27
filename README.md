@@ -1,62 +1,87 @@
-# P-2-C-1
-1.2. Here's an example of an e-commerce product page using HTML5, CSS3, and Tailwind CSS. This page will display product information, including images, descriptions, price, and options for adding to the cart. Use Tailwind CSS to create a visually appealing and consistent layout.
+Here is a ready-to-use `README.md` for your **E-Commerce Product Page (E-Shop)** built with HTML5 and Tailwind CSS. You can copy and paste this directly into your GitHub repository.
 
-Program:-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Product Page</title>
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+```markdown
+# E-Commerce Product Page (E-Shop)
 
-</head>
-<body class="bg-gray-100 text-gray-900">
+A clean, modern **E-Commerce Product Page** built with **HTML5** and styled using **Tailwind CSS (v2.2.19)**. It showcases a product with a main image, thumbnail gallery, description, price, quantity selector, and an "Add to Cart" button inside a consistent layout.
 
-    <!-- Navbar -->
-    <nav class="bg-pink-300 text-white p-4">
-        <div class="container mx-auto flex justify-between items-center">   
-             <a href="#" class="text-2xl font-bold">E-Shop</a>        
-            <ul class="flex space-x-4">
-                <li><a href="#" class="hover:text-green-300">Home</a></li>
-                <li><a href="#" class="hover:text-green-300">Shop</a></li>
-                <li><a href="#" class="hover:text-green-300">Cart</a></li>
-                <li><a href="#" class="hover:text-green-300">Contact</a></li>
-            </ul>
-           
-        </div>
-    </nav>
+---
 
-    <!-- Product Section -->
-    <main class="container mx-auto p-4 mt-8 bg-white rounded-lg">
-        <div class="flex md:space-x-8">
-            <!-- Product Images -->
-            <div class="w-1/2">
-                <img src="4X4.jpg" alt="Product Image" class="w-full h-auto rounded-lg">
-                <div class="flex space-x-2 mt-4">
-                    <img src="1X1_1.jpg" alt="Thumbnail 1" class="w-1/3 h-auto rounded-lg cursor-pointer">
-                    <img src="1X1_2.jpg" alt="Thumbnail 2" class="w-1/3 h-auto rounded-lg cursor-pointer">
-                    <img src="1X1_3.jpg" alt="Thumbnail 3" class="w-1/3 h-auto rounded-lg cursor-pointer">                    
-                </div>
-            </div>
-            <!-- Product Information -->
-            <div class="w-1/2 mt-8">
-                <h1 class="text-3xl font-bold mb-4">Product Title</h1>
-                <p class="text-gray-700 mb-4">This is a brief description of the product, highlighting its key features and benefits. It gives the customer an overview of what to expect.</p>
-                <p class="text-2xl font-semibold mb-4">Rs.99.99</p>
-                <div class="flex items-center mb-4">
-                    <label for="quantity" class="mr-2 bg">Quantity:</label>
-                    <input type="number" id="quantity" name="quantity" min="1" value="1" class="w-16 p-2 border border-gray-300 rounded-lg">
-                </div>
-                <button class="bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600">Add to Cart</button>
-            </div>
-        </div>
-    </main>
+## Features
 
-    <!-- Footer -->
-    <footer class="bg-gray-800 text-white text-center p-4 mt-8">
-        <p align="center"><a href="https://www.tutsraja.com/"> Tuts Raja </a> &copy; 2026 E-Shop. All rights reserved.</p>
-    </footer>
+- **Navigation Bar**: Header with the **E-Shop** brand logo and navigation links (`Home`, `Shop`, `Cart`, `Contact`) with hover effects.
+- **Product Image Gallery**: Two-column layout featuring a large main product image (`4X4.jpg`) and three clickable-style thumbnail images (`1X1_1.jpg`, `1X1_2.jpg`, `1X1_3.jpg`).
+- **Product Details Panel**: Clearly displays the product title, description, and price (`Rs.99.99`).
+- **Cart Controls**: Includes a numeric quantity selector (`min="1"`) and a styled **Add to Cart** button.
+- **Footer**: Dark footer with copyright information and attribution link.
+- **Zero-Build Setup**: Loads Tailwind CSS via CDN (`https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css`), so it runs directly in any web browser without Node.js or build tools.
 
-</body>
-</html>
+---
+
+## Tech Stack
+
+- **HTML5** – Semantic markup (`<nav>`, `<main>`, `<footer>`)
+- **CSS3 / Tailwind CSS v2.2.19** – Utility-first styling via jsDelivr CDN
+
+---
+
+## Project Structure
+
+```text
+ecommerce-product-page/
+├── index.html      # Main product page
+├── 4X4.jpg         # Main product image
+├── 1X1_1.jpg       # Thumbnail image 1
+├── 1X1_2.jpg       # Thumbnail image 2
+├── 1X1_3.jpg       # Thumbnail image 3
+└── README.md       # Project documentation
+
+```
+
+---
+
+## Getting Started
+
+1. **Clone the repository**
+```bash
+git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
+cd <your-repo-name>
+
+```
+
+
+2. **Add product images**
+* Ensure `4X4.jpg`, `1X1_1.jpg`, `1X1_2.jpg`, and `1X1_3.jpg` are placed in the same folder as `index.html`.
+
+
+3. **Open in browser**
+* Double-click `index.html`, or
+* Use the **Live Server** extension in VS Code to preview changes live.
+
+
+
+---
+
+## Customization
+
+Before publishing, update the placeholder details in `index.html`:
+
+* Replace `Product Title`, the product description, and `Rs.99.99` with your actual product information.
+* Swap the placeholder image filenames with your real product photos.
+* Add JavaScript functionality to switch the main image when thumbnails are clicked and handle **Add to Cart** actions.
+
+---
+
+## License
+
+This project is open for educational and personal use.
+
+© 2026 [Tuts Raja](https://www.tutsraja.com/) E-Shop. All rights reserved.
+
+```
+
+*(Remember to replace `<your-username>` and `<your-repo-name>` with your actual GitHub repository details.)*
+
+<FollowUp label="Want me to add JavaScript for interactive thumbnail switching and cart alerts?" query="Add JavaScript to my E-Commerce Product Page so clicking thumbnails updates the main image and clicking Add to Cart shows the selected quantity."/>
+
+```
